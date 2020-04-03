@@ -8,7 +8,7 @@ Non-exhaustive list of Bluetooth host devices known to work with the drivers and
 
 Hardware ID | Name | Status | Remarks
 ----------- | ---- | ------ | -------
-`USB\VID_0A12&PID_0001` | Hama Nano Bluetooth USB Adapter | ✔️ | Very common chip used in multiple brands, typically displayed in Windows as "Generic Bluetooth Radio"
+`USB\VID_0A12&PID_0001` | Hama Nano Bluetooth USB Adapter | ✔️ | Very common chip used in multiple brands, typically displayed in Windows as "Generic Bluetooth Radio".
 `USB\VID_0461&PID_4D75` | Rocketfish™ Bluetooth USB Adapter RF-FLBTAD | ❔ | 
 `USB\VID_050D&PID_065A` | Belkin F8T065bf | ❔ | 
 `USB\VID_07D1&PID_F101` | DBT-122 Wireless USB Bluetooth Adapter | ❔ | 
@@ -16,7 +16,7 @@ Hardware ID | Name | Status | Remarks
 `USB\VID_0DF6&PID_2200` | Sitecom CN-512 | ❔ | 
 `USB\VID_0E5E&PID_6622` | Conwise CW6622 | ❔ | 
 `USB\VID_1131&PID_1001` | ISSC KY-BT100 | ❔ | 
-`USB\VID_0BB4&PID_0306` | Broadcom BCM20703 | ✔️ | 
+`USB\VID_0BB4&PID_0306` | Broadcom BCM20703 | ❌ | HTC VIVE (Steam OpenVR) customized device. Can be used in parallel with "vanilla" dongle without issues though.
 
 # Integrated Modules/Chips in Laptops or other Devices
 
