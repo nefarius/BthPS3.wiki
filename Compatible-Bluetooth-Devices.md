@@ -16,6 +16,7 @@ Hardware ID | Name | Status | Remarks
 `USB\VID_0DF6&PID_2200` | Sitecom CN-512 | ❔ | 
 `USB\VID_0E5E&PID_6622` | Conwise CW6622 | ❔ | 
 `USB\VID_1131&PID_1001` | ISSC KY-BT100 | ❔ | 
+`USB\VID_0BB4&PID_0306` | Broadcom BCM20703 | ✔️ | 
 
 # Integrated Modules/Chips in Laptops or other Devices
 
