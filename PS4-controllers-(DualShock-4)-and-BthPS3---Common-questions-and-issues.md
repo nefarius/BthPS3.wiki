@@ -53,4 +53,4 @@ When the filter is enabled and `isWIRELESSSupported` is `1`, the controller does
 
 **"I can pair my DS4 and reconnect it normally with BthPS3 installed by using the instructions here, but after Restarting/Shuting Down then turning on/Sleep cycling Windows I can’t reconnect my DS4 anymore and I need to un-pair then repair the controller to Windows"**
 
- This probably has nothing to do with BthPS3. More chances of being a problem with your Bluetooth adapter. If it is a USB dongle, try using in other ports, then re-pair the controller and test again (specially, if your dongle is a 2.0 USB one, try using in a proper 2.0 port and not in a 3.0/3.1 one).
+ This probably has nothing to do with BthPS3. More chances of being a problem with your Bluetooth adapter. If it is a USB dongle, try using in other ports, then re-pair the controller and test again (specially, if your dongle is a 2.0 USB one, try using it in a proper 2.0 port and not in a 3.0/3.1 one).
