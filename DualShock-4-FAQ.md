@@ -1,4 +1,4 @@
-# DualShock 4 FAQ
+# Frequently Asked Questions about the DS4
 
 ## Pairing a DualShock 4 to Windows
 
