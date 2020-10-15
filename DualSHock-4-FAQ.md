@@ -1,8 +1,10 @@
-# Pairing a DualShock 4 Controller to Windows
- 
-The pairing process of the controller to Windows does not change. The user need to input the Pairing Button Combo in the DualShock 4 and then add the controller as a new device on Windows. More info on this can be googled around
+# DualSHock 4 FAQ
 
-# Reconnecting an already paired DualShock 4 to Windows
+## Pairing a DualShock 4 to Windows
+
+The pairing process of the controller on Windows does not change. Press the dedicated PC mode pairing button combination and the controller becomes visible to Windows. Use the search engine of your choice to find out how to do that, it's documented quite well.
+
+## Reconnecting an already paired DualShock 4 to Windows
 
  The "reconnect process", the one where the user only press the "PS" Button on the controller and the controller should reconnect to Windows after a few seconds, is slightly different than the usual.
 
