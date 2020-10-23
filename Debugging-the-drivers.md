@@ -32,7 +32,7 @@ Once everything we like to know has been captured, stop the session so the data 
 Remove-EtwTraceSession -Name BthPS3
 ```
 
-The log file should now exist under the C:\-Drive:
+The log file should now exist under the C:\\-Drive:
 
 ![Folder](./images/AnyDesk_LVe8LzooAQ.png)
 
