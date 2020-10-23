@@ -20,6 +20,10 @@ Should looks similar to this:
 
 ![PowerShell](./images/35cnHUOIwv.png)
 
+## Perform the action you want captured
+
+Now is the time to attempt pairing a controller or whatever logic you wish to test and get captured in the trace log file.
+
 ## Stop trace session
 
 Once everything we like to know has been captured, stop the session so the data collection stops and the log file is closed:
