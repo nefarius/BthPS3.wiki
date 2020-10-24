@@ -2,7 +2,9 @@
 
 Kernel Drivers typically don't write traditional log files that end up on the disk somewhere, instead [Event Tracing for Windows](https://docs.microsoft.com/en-us/windows-hardware/test/wpt/event-tracing-for-windows) is used to write messages to a special logging facility we can tap into with a bit of command line magic.
 
-## Start trace session
+## Capture the trace
+
+### Start trace session
 
 Fire up PowerShell with administrative privileges by pressing `Win + X` and selecting it from the appearing menu like so:
 
@@ -20,11 +22,11 @@ Should looks similar to this:
 
 ![PowerShell](./images/35cnHUOIwv.png)
 
-## Perform the action you want captured
+### Perform the action you want captured
 
 Now is the time to attempt pairing a controller or whatever logic you wish to test and get captured in the trace log file.
 
-## Stop trace session
+### Stop trace session
 
 Once everything we like to know has been captured, stop the session so the data collection stops and the log file is closed:
 
@@ -36,4 +38,6 @@ The log file should now exist under the C:\\-Drive:
 
 ![Folder](./images/AnyDesk_LVe8LzooAQ.png)
 
-Submit the `BthPS3.etl` file to Nefarius 😁
+## Great, I got it, what now
+
+So we've captured the `BthPS3.etl` file, but what now? Well, the easy way is to submit it to Nefarius for analysis 😁 Or, you can take a peek at its contents for yourself if you read on.
