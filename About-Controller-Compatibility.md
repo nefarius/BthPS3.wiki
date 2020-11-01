@@ -10,4 +10,6 @@ While this project has been designed with highest compatibility towards cheaper 
 
 I encourage any user to test this solution with their hardware, yet keep in mind, that "my BlyatShock 3.5 from VeryLowPriceStore LLC. doesn't work" issue reports will be discarded without further comment. It is simply not my desire nor my job to fix other el cheapo manufacturers broken firmware. You can send me the hardware in question though for analysis, maybe one day I can be the proud owner of Bluetooth Classic sniffer equipment 😇 Or someone finds a way to soft-mod a PlayStation 3 so a packet capture of the Bluetooth host module is possible.
 
+---
+
 **TL;DR:** if your controller works, great! If it doesn't, well, life's not always fair 😜
